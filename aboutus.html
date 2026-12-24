@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | 247QualityMeds – Medicine Access Information in India</title>
+  <meta name="description" content="Learn about 247QualityMeds, our focus on clear medicine access information, patient enquiries, prescription requirements, and applicable import processes in India.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .about-page { padding: 3.25rem 0 4rem; }
+    .about-hero { display:grid; grid-template-columns:1.2fr .8fr; gap:2.5rem; align-items:center; margin-bottom:3rem; }
+    .about-kicker { display:inline-block; margin-bottom:1rem; color:var(--blue,#1769aa); font-size:var(--fs-xs); font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+    .about-title { margin:0 0 1.1rem; font-size:clamp(2rem,4vw,3.25rem); line-height:1.12; }
+    .about-lead { max-width:720px; color:var(--text-muted,#687385); font-size:1.12rem; line-height:1.8; }
+    .about-visual { min-height:300px; padding:2rem; display:flex; flex-direction:column; justify-content:space-between; border-radius:14px; background:linear-gradient(145deg,#102b4e,#1769aa); color:#fff; box-shadow:0 14px 35px rgba(20,50,85,.16); }
+    .about-visual-mark { font-size:3rem; line-height:1; }
+    .about-visual strong { display:block; max-width:340px; font-size:1.55rem; line-height:1.35; }
+    .about-visual span { opacity:.82; font-size:.92rem; }
+    .about-section { margin:2.5rem 0; }
+    .about-section h2 { margin:0 0 1rem; font-size:clamp(1.45rem,2.5vw,2rem); }
+    .about-section p { max-width:900px; color:var(--text-muted,#687385); line-height:1.85; margin:.65rem 0; }
+    .about-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; margin:1.5rem 0; }
+    .about-card { padding:1.5rem; border:1px solid var(--border,#e6eaf0); border-radius:12px; background:var(--white,#fff); }
+    .about-card .about-card-icon { font-size:1.7rem; margin-bottom:.8rem; }
+    .about-card h3 { margin:0 0 .55rem; font-size:1.1rem; }
+    .about-card p { margin:0; font-size:.95rem; line-height:1.7; }
+    .about-steps { counter-reset:access; display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; margin:1.5rem 0; }
+    .about-step { counter-increment:access; padding:1.2rem; border-radius:10px; background:var(--bg-light,#f5f7fa); }
+    .about-step::before { content:"0" counter(access); display:block; margin-bottom:.65rem; color:var(--blue,#1769aa); font-weight:800; font-size:1.2rem; }
+    .about-step h3 { margin:0 0 .45rem; font-size:1rem; }
+    .about-step p { margin:0; font-size:.9rem; line-height:1.65; }
+    .about-note { padding:1.2rem 1.4rem; border-left:4px solid var(--blue,#1769aa); background:var(--bg-light,#f5f7fa); color:var(--text-muted,#687385); line-height:1.75; }
+    .about-cta { margin-top:3rem; padding:2.25rem; border-radius:14px; background:var(--bg-light,#f5f7fa); text-align:center; }
+    .about-cta h2 { margin:0 0 .7rem; }
+    .about-cta p { max-width:680px; margin:0 auto 1.25rem; color:var(--text-muted,#687385); line-height:1.75; }
+    @media(max-width:800px) {
+      .about-hero { grid-template-columns:1fr; }
+      .about-cards { grid-template-columns:1fr; }
+      .about-steps { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:480px) {
+      .about-page { padding:2rem 0 3rem; }
+      .about-steps { grid-template-columns:1fr; }
+      .about-visual { min-height:230px; }
+      .about-cta { padding:1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Popular medicine access questions -->
+  <div class="ticker" aria-label="Popular medicine access questions">
+    <div class="ticker__label">Popular</div>
+    <div class="ticker__track">
+      <span class="ticker__item">How Can Naxitamab (Danyelza) Be Accessed in India?</span>
+      <span class="ticker__item">How to Access Sacituzumab Tirumotecan in India?</span>
+      <span class="ticker__item">What Is the Process to Get Lazertinib in India?</span>
+      <span class="ticker__item">How Can Canakinumab Injection Be Obtained in India?</span>
+      <span class="ticker__item">What Is the Cost of Binimetinib in India?</span>
+      <span class="ticker__item">How to Get Iptacopan Capsules in India?</span>
+      <span class="ticker__item">How to Check Ivonescimab Availability and Access in India?</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header__top">
+        <span class="header__date"></span>
+        <div class="header__top-right">
+          <a href="https://247qualitymeds.com/contact-us/" class="text-blue fw-bold" style="font-size:var(--fs-xs)">Contact</a>
+          <span>|</span>
+          <a href="index.html" class="text-blue fw-bold" style="font-size:var(--fs-xs)">Medicine Guides</a>
+        </div>
+      </div>
+      <div class="header__main">
+        <a href="index.html" class="header__logo">
+          <div>
+            <span class="header__logo-text">247QualityMeds - Blogs</span>
+            <span class="header__logo-tagline">Medicine Access Information for Patients in India</span>
+          </div>
+        </a>
+        <div class="header__search">
+          <span class="header__search-icon">&#128269;</span>
+          <input type="search" placeholder="Search medicine access guides..." aria-label="Search articles">
+        </div>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="container">
+        <button class="burger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="category.html" class="nav__link">Find Medicines In India</a></li>
+          <li><a href="aboutus.html" class="nav__link active" aria-current="page">About</a></li>
+          <span class="nav__spacer"></span>
+          <li><a href="https://247qualitymeds.com/contact-us/" class="nav__cta">Get Free Consultation Today!</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="about-page">
+    <div class="container">
+      <div class="about-hero reveal">
+        <div>
+          <span class="about-kicker">About 247QualityMeds</span>
+          <h1 class="about-title">Clearer information for medicine access in India.</h1>
+          <p class="about-lead">247QualityMeds shares patient-focused information and supports enquiries about medicines that may not be routinely available in India. We aim to make the questions around availability, documentation, cost, and access processes easier to understand.</p>
+        </div>
+        <div class="about-visual" aria-label="247QualityMeds patient information">
+          <div class="about-visual-mark" aria-hidden="true">+</div>
+          <strong>Helping patients and caregivers understand the next steps in a medicine access enquiry.</strong>
+          <span>Information · Enquiry support · Patient-focused guidance</span>
+        </div>
+      </div>
+
+      <section class="about-section reveal">
+        <h2>What does 247QualityMeds do?</h2>
+        <p>Some medicines may not be approved, registered, or commercially available through routine channels in India. In such cases, patients and caregivers may need clear information about whether an individual access route can be explored.</p>
+        <p>247QualityMeds provides medicine-related information and a point of contact for patient-specific enquiries. Depending on the medicine and the circumstances, an enquiry may involve checking product availability, reviewing the treating doctor's prescription and supporting medical documents, and understanding the applicable import and regulatory requirements.</p>
+        <p>Every enquiry is medicine-specific and patient-specific. An enquiry does not guarantee that a medicine can be sourced or supplied.</p>
+      </section>
+
+      <section class="about-section reveal">
+        <h2>What guides our approach?</h2>
+        <div class="about-cards">
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">◎</div>
+            <h3>Clear information</h3>
+            <p>We explain medicine access topics in straightforward language, including availability considerations, prescription requirements, documentation, and potential costs.</p>
+          </article>
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">＋</div>
+            <h3>Patient-specific enquiries</h3>
+            <p>Medicine requirements can differ by patient and product. Enquiries should be considered in the context of the treating physician's prescription and relevant medical records.</p>
+          </article>
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">✓</div>
+            <h3>Regulatory awareness</h3>
+            <p>Any potential access or import arrangement must be assessed against the applicable Indian rules, required permissions, and product-specific conditions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section reveal">
+        <h2>How can a medicine access enquiry begin?</h2>
+        <p>The exact process depends on the medicine, its regulatory status, and the patient's circumstances. A typical enquiry may involve the following checks:</p>
+        <div class="about-steps">
+          <div class="about-step">
+            <h3>Share the medicine details</h3>
+            <p>Identify the medicine, brand or generic name, strength, dosage form, and prescribed quantity.</p>
+          </div>
+          <div class="about-step">
+            <h3>Discuss the prescription</h3>
+            <p>The treating doctor's valid prescription and relevant clinical documents may be needed for review.</p>
+          </div>
+          <div class="about-step">
+            <h3>Check requirements</h3>
+            <p>Product availability and applicable import or regulatory requirements must be assessed.</p>
+          </div>
+          <div class="about-step">
+            <h3>Request an estimate</h3>
+            <p>If the enquiry can proceed, request a current estimate and clarification of the next steps.</p>
+          </div>
+        </div>
+        <div class="about-note">The documents, permissions, timelines, and availability can vary. The treating physician and relevant authorities should guide medical and regulatory decisions.</div>
+      </section>
+
+      <section class="about-section reveal">
+        <h2>What information can patients find on our website?</h2>
+        <p>Our medicine guides are intended to help patients and caregivers understand common questions before making an enquiry. Topics may include:</p>
+        <ul>
+          <li>Whether a medicine is reported as available or requires a specific access enquiry in India.</li>
+          <li>Medicine names, strengths, dosage forms, and general treatment information.</li>
+          <li>Prescription and medical documentation considerations.</li>
+          <li>Factors that may affect an estimated medicine cost.</li>
+          <li>Questions to discuss with the treating physician and the relevant access team.</li>
+        </ul>
+        <p>Information on the website is general and may change as product status, availability, and regulatory requirements change. Please contact us to enquire about current, medicine-specific details.</p>
+      </section>
+
+      <section class="about-section reveal">
+        <h2>Our medical information policy</h2>
+        <p>Website content is provided for general information. It is not a substitute for advice from a qualified healthcare professional, and it should not be used to diagnose a condition, select a treatment, or change a prescribed dose.</p>
+        <p>Patients should consult their treating physician for decisions about treatment. Medicines must be used only under appropriate medical supervision. Any supply arrangement is subject to prescription review, product availability, and applicable regulatory and import requirements.</p>
+      </section>
+
+      <section class="about-cta reveal">
+        <h2>Have a medicine access question?</h2>
+        <p>Contact 247QualityMeds with the medicine name and your enquiry. Our team can help clarify the information and requirements that may need to be checked.</p>
+        <a href="https://247qualitymeds.com/contact-us/" class="nav__cta">Contact 247QualityMeds</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__brand-title">247QualityMeds Blogs</h3>
+          <p class="footer__brand-text">Sharing clear, patient-focused information about accessing medicines in India. Medicine supply is subject to prescription review, product availability, and applicable regulatory requirements.</p>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Sections</h4>
+          <a href="category.html" class="footer__link">Medicine Access</a>
+          <a href="category.html" class="footer__link">Oral Medicines</a>
+          <a href="category.html" class="footer__link">Patient Guides</a>
+          <a href="category.html" class="footer__link">Cost and Pricing</a>
+          <a href="category.html" class="footer__link">Treatment Information</a>
+          <a href="category.html" class="footer__link">Medicine Guides</a>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Company</h4>
+          <a href="about-us.html" class="footer__link">About Us</a>
+          <a href="https://247qualitymeds.com/contact-us/" class="footer__link">Contact</a>
+          <a href="#" class="footer__link">Medical Content Policy</a>
+          <a href="#" class="footer__link">Content Updates</a>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Legal</h4>
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Cookie Policy</a>
+          <a href="#" class="footer__link">Accessibility</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year></span> 247QualityMeds Blogs. All rights reserved.</span>
+        <div class="footer__social">
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
