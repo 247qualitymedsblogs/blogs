@@ -1,60 +1,71 @@
-# NEWSROOM — News Portal & Journalism Template
+# 247QUALITYMEDS — Medicine Access & Patient Information Website
 
-**"Truth in Every Headline."**
+**"Clear Information. Better Understanding of Medicine Access."**
 
-A premium, responsive news portal template built with HTML, CSS, and vanilla JavaScript. Designed for news organizations, digital journalism outlets, and editorial publications that demand authoritative visual presence and flawless content hierarchy.
+A responsive medicine information and access website built with HTML5, CSS3, and vanilla JavaScript. Designed to help patients, caregivers, and healthcare readers understand medicine availability, prescription requirements, patient-specific access enquiries, and applicable import processes in India.
+
+The website combines an editorial-style layout with patient-focused content, medicine access guides, and clear navigation.
 
 ---
 
 ## 📸 Screenshot
 
-![Homepage Preview](screenshot.png)
+![247QualityMeds Homepage Preview](screenshot.png)
 
 ## Live Pages
 
 | Page | Description | File |
-|------|-------------|------|
-| Home | Featured hero story, category sections, trending sidebar, newsletter | [index.html](index.html) |
-| Article | Full article page with author info, drop cap, share buttons, related stories | [article.html](article.html) |
-| Category | Filterable article grid with category chips | [category.html](category.html) |
-| Contact | Contact form with editorial office info, secure tip line, hours | [contact.html](contact.html) |
+|---|---|---|
+| Home | Featured medicine access guides, popular enquiries, latest articles, and newsletter | [index.html](index.html) |
+| Article | Detailed medicine information, access guidance, dosage information, and related articles | [article.html](article.html) |
+| Category | Medicine access articles organised by category | [category.html](category.html) |
+| About Us | Information about 247QualityMeds, its purpose, approach, and patient enquiry process | [about-us.html](about-us.html) |
+| Contact | Contact information and patient enquiry options | [contact.html](contact.html) |
 
 ---
 
 ## Design Language
 
-NEWSROOM draws its visual identity from broadsheet newspaper tradition adapted for digital. Key design signatures:
+247QualityMeds uses an editorial-inspired design adapted for medicine information and patient education.
 
-- **Breaking news ticker** with red label and infinite scroll animation
-- **Newspaper rule-line dividers** (thick borders, double rules) establishing editorial hierarchy
-- **Lora serif headings** paired with **Roboto sans-serif body** for authoritative readability
-- **Drop cap first paragraphs** on article pages evoking print journalism
-- **High-contrast dark header/nav** against clean white content areas
-- **Numbered trending items** with oversized serif numerals
-- **Newsletter section** with blue gradient and form validation
+Key design elements include:
+
+- **Editorial-style navigation** for easy access to medicine guides and patient resources.
+- **Featured medicine guides** highlighting relevant access and availability information.
+- **Structured article layouts** that organise medicine information into readable sections.
+- **Question-based headings** that reflect common patient and caregiver searches.
+- **Clear typography** designed for readability across desktop and mobile devices.
+- **Responsive article cards** for browsing medicine-related content.
+- **Newsletter section** for patient-focused medicine access updates.
+- **Consistent contact calls to action** for medicine-specific enquiries.
 
 ---
 
 ## Tech Stack
 
-- **HTML5** semantic markup with ARIA attributes
-- **CSS3** custom properties, CSS Grid, Flexbox, transitions
-- **Vanilla JavaScript** — no frameworks, no dependencies
-- **Google Fonts** — Lora (headings) + Roboto (body)
-- **22 source images** in `assets/img/`
+- **HTML5** — Semantic markup and accessible page structure.
+- **CSS3** — Custom properties, responsive layouts, CSS Grid, Flexbox, and transitions.
+- **Vanilla JavaScript** — Interactive navigation, search interface, animations, and form behaviour.
+- **Google Fonts** — Lora for editorial headings and Roboto for body text.
+- **Local image assets** — Medicine-related article images stored in `assets/img/`.
+
+No JavaScript framework or build process is required.
 
 ---
 
 ## Getting Started
 
-1. Clone or download the project folder
-2. Open `index.html` in any modern browser
-3. All pages are fully standalone — no build step required
+1. Download or clone the project folder.
+2. Keep the `assets` directory alongside the HTML pages.
+3. Open `index.html` in a modern web browser.
+4. Update the content, images, and navigation links as required.
 
 ```bash
-cd news-portal-html-template
+cd 247qualitymeds-website
 open index.html
 ```
+
+The website can be hosted on any standard static web hosting service.
 
 ---
 
@@ -62,72 +73,131 @@ open index.html
 
 ### Colors
 
-Edit the CSS custom properties in `assets/css/style.css`:
+Edit the CSS custom properties in `assets/css/style.css` to modify the website's visual identity.
 
 ```css
 :root {
-  --c-dark:   #111827;  /* Primary dark */
-  --c-blue:   #2563EB;  /* Accent blue */
-  --c-accent: #DC2626;  /* Breaking news red */
-  --c-gray:   #F3F4F6;  /* Background gray */
-  --c-white:  #FFFFFF;  /* Content white */
+  --c-dark:   #111827;
+  --c-blue:   #2563EB;
+  --c-accent: #DC2626;
+  --c-gray:   #F3F4F6;
+  --c-white:  #FFFFFF;
 }
 ```
 
 ### Typography
 
-Swap fonts by updating the `@import` URL and the `--ff-heading` / `--ff-body` variables. Lora works well with any editorial serif; Roboto pairs cleanly with most sans-serif alternatives.
+Update the Google Fonts import and the `--ff-heading` and `--ff-body` CSS variables to change the typography.
 
-### Content
+### Website Content
 
-Replace images in `assets/img/` and update article text directly in the HTML files. All content is hard-coded for maximum performance and SEO.
+- Edit medicine descriptions and article content directly in the HTML files.
+- Replace article images in `assets/img/`.
+- Update navigation links when adding new pages.
+- Update page titles and meta descriptions for individual pages.
+- Keep medicine names, strengths, and medical information consistent with reliable product information.
+
+### Brand and Contact Information
+
+Update the website's branding, contact details, and enquiry links wherever required.
+
+Website: https://247qualitymeds.com/
+
+Contact: https://247qualitymeds.com/contact-us/
 
 ---
 
-## Features
+## Website Features
 
-- Breaking news ticker with CSS animation
-- Sticky header with search
-- Responsive burger menu (mobile)
-- Category filter system (category page)
-- Contact form with client-side validation
-- Newsletter subscription form
-- IntersectionObserver reveal animations
-- `prefers-reduced-motion` support
-- Print-friendly styles
-- Semantic HTML with ARIA labels
-- Dynamic year and date display
+- Featured medicine access guides.
+- Popular medicine enquiry sections.
+- Latest medicine-related articles.
+- Category-based article organisation.
+- Responsive navigation and mobile menu.
+- Search interface for medicine-related content.
+- Newsletter subscription section.
+- Article cards with related content.
+- About Us and Contact pages.
+- IntersectionObserver-based reveal animations.
+- `prefers-reduced-motion` accessibility support.
+- Semantic HTML and ARIA attributes.
+- Dynamic date and year display.
+- Responsive layouts for desktop, tablet, and mobile.
 
 ---
 
 ## File Structure
 
-```
-news-portal-html-template/
-├── index.html          # Home page
-├── article.html        # Full article page
-├── category.html       # Category grid with filter
-├── contact.html        # Contact form
-├── README.md           # This file
+```text
+247qualitymeds-website/
+├── index.html
+├── article.html
+├── category.html
+├── about-us.html
+├── contact.html
+├── README.md
 └── assets/
     ├── css/
-    │   └── style.css   # Full design system (500+ lines)
+    │   └── style.css
     ├── js/
-    │   └── main.js     # All interactive behavior
+    │   └── main.js
     └── img/
         ├── logo.png
-        ├── top-news-1.jpg ... top-news-5.jpg
-        ├── cat-news-1.jpg ... cat-news-12.jpg
-        ├── latest-news.jpg
-        ├── popular-news.jpg
-        └── adds-1.jpg, adds-2.jpg
+        ├── Naxitamab.png
+        ├── lazertinib-lazcluz-availability-in-india.png
+        ├── canakinumab-availability-in-india-read-blogs.png
+        ├── ivonescimab-price-availability-in-india.png
+        ├── sacituzumab-trimutican-price-availability-in-india.png
+        ├── naxitamab-availability-in-india-read-blog.png
+        ├── binimetinib-mektovi-price-availability-in-india.png
+        └── iptacopan-price-availability-in-india.png
 ```
+
+*The image filenames above are examples of assets used in the medicine access pages. Keep the actual filenames and folder paths consistent with your project.*
 
 ---
 
-## SEO Keywords
+## Content Focus
 
-news portal, journalism template, news website, breaking news, editorial design, news homepage, article page, news category, responsive news, HTML news template, vanilla JS, newspaper design, digital journalism
+The website publishes patient-focused information about:
+
+- Oncology medicines and treatment-related information.
+- Rare disease medicines.
+- Medicine availability and access enquiries in India.
+- Named Patient Program (NPP) and Named Patient Import (NPI) information.
+- Prescription and medical documentation considerations.
+- Medicine strengths, dosage forms, and storage information.
+- Medicine pricing and cost enquiries.
+- Applicable regulatory and import requirements.
+
+---
+
+## SEO and Content Strategy
+
+The website is structured to make medicine information easier to discover through search engines and answer engines.
+
+Content principles include:
+
+- Question-based headings reflecting real patient searches.
+- Descriptive page titles and meta descriptions.
+- Clear medicine names, generic names, and strengths.
+- Readable paragraphs and organised article sections.
+- Internal links between relevant medicine guides.
+- Descriptive image alternative text.
+- Relevant structured data where appropriate.
+- Accurate, useful, and regularly reviewed medical information.
+
+### SEO Keywords
+
+medicine access in India, medicine availability in India, oncology medicines, rare disease medicines, Named Patient Program India, Named Patient Import India, medicine price in India, medicine sourcing enquiry, prescription medicine access, international medicines in India, patient medicine guides.
+
+---
+
+## Medical Information Disclaimer
+
+Content published on 247QualityMeds is intended for general informational purposes only. It does not replace professional medical advice, diagnosis, or treatment.
+
+Medicine access and supply are subject to prescription review, product availability, and applicable regulatory and import requirements. Patients should consult their treating physician before making any treatment-related decisions.
 
 ---
 
@@ -142,9 +212,10 @@ news portal, journalism template, news website, breaking news, editorial design,
 
 ## License
 
-Free for personal and commercial use. Attribution appreciated but not required.
+Update this section according to the applicable license and permissions for your website assets and source code.
 
 ---
 
-Let's Build Something Together 🚀
-https://tally.so/r/q4q1L9
+**247QualityMeds — Clear, Patient-Focused Medicine Access Information.**
+
+Website
