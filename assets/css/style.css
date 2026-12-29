@@ -141,7 +141,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--ff-heading);font-weight:var(--fw-bold);line-
 .section-heading h2{white-space:nowrap;font-size:var(--fs-xl);text-transform:uppercase;letter-spacing:.04em}
 
 /* ── 4. REVEAL ANIMATION ──────────────────────────────────── */
-.reveal{
+/* .reveal{
   opacity:0;
   transform:translateY(28px);
   transition:opacity var(--dur-slow) var(--ease),transform var(--dur-slow) var(--ease);
@@ -161,7 +161,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--ff-heading);font-weight:var(--fw-bold);line-
 
 @media(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
-}
+} */
 
 /* ── 5. BREAKING NEWS TICKER ──────────────────────────────── */
 .ticker{
